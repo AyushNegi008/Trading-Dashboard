@@ -14,7 +14,7 @@ export default function ActivityLogs({session}) {
       try {
         
         const cleanSession = session.id.replace("session_", "");
-        const res = await fetch(`http://localhost:5000/api/logs/${cleanSession}`);
+        const res = await fetch(`http://130.107.49.231:5000/api/logs/${cleanSession}`);
         const data = await res.json();
         setLogs(data);
         if (data.length > 0) setSelectedLog(data[0]);

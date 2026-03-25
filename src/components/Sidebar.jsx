@@ -63,7 +63,7 @@ export default function Sidebar({ logout, onSelectSession, selectedSession }) {
         }
       };
 
-      await fetch("http://localhost:5000/api/bot/start", {
+      await fetch("http://130.107.49.231:5000/api/bot/start", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
@@ -101,7 +101,7 @@ export default function Sidebar({ logout, onSelectSession, selectedSession }) {
 
   const loadSessions = async () => {
     try {
-      const res = await fetch("http://localhost:5000/api/bot/sessions");
+      const res = await fetch("http://130.107.49.231:5000/api/bot/sessions");
       const data = await res.json();
       setSessions(data);
     } catch (err) {
@@ -119,7 +119,7 @@ export default function Sidebar({ logout, onSelectSession, selectedSession }) {
 
   const deleteSession = async (sessionId) => {
   try {
-    await fetch(`http://localhost:5000/api/bot/stop/${sessionId}`, {
+    await fetch(`http://130.107.49.231:5000/api/bot/stop/${sessionId}`, {
       method: "POST",
       credentials: "include"
     });
