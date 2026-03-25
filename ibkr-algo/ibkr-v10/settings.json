@@ -1,0 +1,10 @@
+{
+    "MP": {
+        "currency": "USD",
+        "exchange": "NASDAQ",
+        "buy_quantity": 120,
+        "time_gap": 1,
+        "sell_range": 0.1,
+        "buy_range": 0.3
+    }
+}

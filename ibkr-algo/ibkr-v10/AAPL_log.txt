@@ -1,0 +1,110 @@
+2026-03-20 01:58:38 - 🔌 Connected to IB Gateway
+2026-03-20 01:58:38 - ✅ Contract qualified: Stock(conId=265598, symbol='AAPL', exchange='NASDAQ', primaryExchange='NASDAQ', currency='USD', localSymbol='AAPL', tradingClass='NMS')
+2026-03-20 01:58:40 - 📊 Current price: nan
+2026-03-20 01:58:40 - 🚀 Placing initial BUY 1 @ $nan
+2026-03-20 01:58:41 - ❌ Error placing initial buy order: Socket disconnect
+2026-03-20 01:58:41 - 🔌 Disconnected from IB Gateway
+2026-03-20 02:04:54 - 🔌 Connected to IB Gateway
+2026-03-20 02:04:55 - ✅ Contract qualified: Stock(conId=265598, symbol='AAPL', exchange='NASDAQ', primaryExchange='NASDAQ', currency='USD', localSymbol='AAPL', tradingClass='NMS')
+2026-03-20 02:04:57 - 📊 Current price: nan
+2026-03-20 02:04:57 - 🚀 Placing initial BUY 1 @ $nan
+2026-03-20 02:04:58 - ❌ Error placing initial buy order: Socket disconnect
+2026-03-20 02:04:58 - 🔌 Disconnected from IB Gateway
+2026-03-20 02:06:39 - 🔌 Connected to IB Gateway
+2026-03-20 02:06:39 - ✅ Contract qualified: Stock(conId=265598, symbol='AAPL', exchange='NASDAQ', primaryExchange='NASDAQ', currency='USD', localSymbol='AAPL', tradingClass='NMS')
+2026-03-20 02:06:41 - 📊 Current price: nan
+2026-03-20 02:06:41 - 🚀 Placing initial BUY 1 @ $nan
+2026-03-20 02:06:42 - ❌ Error placing initial buy order: Socket disconnect
+2026-03-20 02:06:42 - 🔌 Disconnected from IB Gateway
+2026-03-20 02:06:52 - 🔌 Connected to IB Gateway
+2026-03-20 02:06:53 - ✅ Contract qualified: Stock(conId=265598, symbol='AAPL', exchange='NASDAQ', primaryExchange='NASDAQ', currency='USD', localSymbol='AAPL', tradingClass='NMS')
+2026-03-20 02:06:55 - 📊 Current price: nan
+2026-03-20 02:06:55 - 🚀 Placing initial BUY 1 @ $nan
+2026-03-20 02:06:56 - ❌ Error placing initial buy order: Socket disconnect
+2026-03-20 02:06:56 - 🔌 Disconnected from IB Gateway
+2026-03-20 15:32:22 - 🔌 Connected to IB Gateway
+2026-03-20 15:32:27 - ✅ Contract qualified: Stock(conId=265598, symbol='AAPL', exchange='NASDAQ', primaryExchange='NASDAQ', currency='USD', localSymbol='AAPL', tradingClass='NMS')
+2026-03-20 15:32:29 - 📊 Current price: 249.47
+2026-03-20 15:32:29 - 🚀 Placing initial BUY 1 @ $249.52
+2026-03-20 15:32:43 - 🔌 Disconnected from IB Gateway
+2026-03-20 15:35:48 - 🚀 Placing initial BUY 1 @ 249.77
+2026-03-20 15:39:03.277026 - ✅ Connected to IB
+2026-03-20 15:39:06.991129 - 🚀 BUY 1 @ 249.77
+2026-03-20 15:41:54.184669 - ✅ Connected to IB
+2026-03-20 15:41:58.168151 - 🚀 BUY 1 @ 249.77
+2026-03-20 15:47:51.589000 - ❌ ERROR: Socket disconnect
+2026-03-20 15:47:56.591273 - ❌ ERROR: [Errno 111] Connect call failed ('127.0.0.1', 7497)
+2026-03-20 15:48:01.593927 - ❌ ERROR: [Errno 111] Connect call failed ('127.0.0.1', 7497)
+2026-03-20 15:48:06.597984 - ❌ ERROR: [Errno 111] Connect call failed ('127.0.0.1', 7497)
+2026-03-20 15:48:11.601429 - ❌ ERROR: [Errno 111] Connect call failed ('127.0.0.1', 7497)
+2026-03-20 15:48:16.604796 - ❌ ERROR: [Errno 111] Connect call failed ('127.0.0.1', 7497)
+2026-03-20 15:48:21.608473 - ❌ ERROR: [Errno 111] Connect call failed ('127.0.0.1', 7497)
+2026-03-21 02:01:11.088977 - ✅ Connected to IB
+2026-03-21 02:01:15.017275 - 🚀 BUY 1 @ 248.64
+2026-03-21 02:01:16.018875 - ✅ BUY filled @ 248.38
+2026-03-21 02:01:18.021916 - 📌 BUY @ 248.07, SELL @ 248.48
+2026-03-21 02:01:28.035313 - 💰 SELL executed
+2026-03-21 02:01:28.037863 - 🛑 Cancelled BUY
+2026-03-21 02:01:30.039961 - 🚀 BUY 1 @ 248.84
+2026-03-21 02:01:32.044486 - ✅ BUY filled @ 248.5
+2026-03-21 02:01:34.049925 - 📌 BUY @ 248.19, SELL @ 248.6
+2026-03-21 02:01:50.239187 - ❌ ERROR: 
+2026-03-21 02:01:56.082619 - 💰 SELL executed
+2026-03-21 02:01:56.083374 - 🛑 Cancelled BUY
+2026-03-21 02:01:58.086209 - 🚀 BUY 1 @ 248.84
+2026-03-21 02:01:59.088538 - ✅ BUY filled @ 248.58
+2026-03-21 02:01:59.251358 - ❌ ERROR: 
+2026-03-21 02:02:01.093831 - 📌 BUY @ 248.27, SELL @ 248.68
+2026-03-21 02:02:08.258712 - ❌ ERROR: 
+2026-03-21 02:02:17.265493 - ❌ ERROR: 
+2026-03-21 02:02:26.272053 - ❌ ERROR: 
+2026-03-21 02:02:35.278868 - ❌ ERROR: 
+2026-03-21 02:02:44.284899 - ❌ ERROR: 
+2026-03-21 02:02:47.912523 - ✅ Connected to IB
+2026-03-21 02:02:50.266964 - 🚀 BUY 1 @ 248.69
+2026-03-21 02:02:51.275493 - ✅ BUY filled @ 248.42
+2026-03-21 02:02:53.283307 - 📌 BUY @ 248.1, SELL @ 248.52
+2026-03-21 02:03:02.197293 - ➕ BUY @ 248.27 | Avg: 248.425 | Count: 1
+2026-03-21 02:03:02.198810 - 🛑 Cancelled SELL
+2026-03-21 02:03:04.212077 - 📌 BUY @ 247.94, SELL @ 248.53
+2026-03-21 02:05:18.593108 - ✅ Connected to IB
+2026-03-21 02:05:21.366893 - 🚀 BUY 1 @ 248.33
+2026-03-21 02:05:23.374650 - ✅ BUY filled @ 248.07
+2026-03-21 02:05:25.381354 - 📌 BUY @ 247.75, SELL @ 248.17
+2026-03-21 02:05:51.439103 - 💰 SELL executed
+2026-03-21 02:05:51.440073 - 🛑 Cancelled BUY
+2026-03-21 02:05:53.441961 - 🚀 BUY 1 @ 248.5
+2026-03-21 02:05:55.448365 - ✅ BUY filled @ 248.21
+2026-03-21 02:05:57.458866 - 📌 BUY @ 247.85, SELL @ 248.31
+2026-03-21 02:06:25.502394 - 💰 SELL executed
+2026-03-21 02:06:25.507452 - 🛑 Cancelled BUY
+2026-03-21 02:06:27.515204 - 🚀 BUY 1 @ 248.62
+2026-03-21 02:06:28.519734 - ✅ BUY filled @ 248.4
+2026-03-21 02:06:30.528182 - 📌 BUY @ 248.08, SELL @ 248.5
+2026-03-21 02:31:03.840365 - ✅ Connected to IB
+2026-03-21 02:31:06.226258 - ⚠️ Price fetch failed, retrying...
+2026-03-21 02:31:09.232034 - ⚠️ Price fetch failed, retrying...
+2026-03-21 02:31:12.236323 - ⚠️ Price fetch failed, retrying...
+2026-03-21 16:21:57.424535 - ✅ Connected to IB
+2026-03-21 16:22:00.725911 - 🚀 BUY 1 @ 250.1
+2026-03-21 21:30:22.427846 - ✅ Connected to IB
+2026-03-21 21:30:25.104635 - 🚀 BUY 1 @ 250.1
+2026-03-22 16:14:28.644416 - ✅ Connected to IB
+2026-03-22 16:14:31.449337 - ⚠️ Price fetch failed, retrying...
+2026-03-22 16:14:34.454995 - ⚠️ Price fetch failed, retrying...
+2026-03-22 16:14:37.466508 - ⚠️ Price fetch failed, retrying...
+2026-03-22 16:14:40.472295 - ⚠️ Price fetch failed, retrying...
+2026-03-22 16:14:43.482069 - ⚠️ Price fetch failed, retrying...
+2026-03-22 16:14:46.489635 - ⚠️ Price fetch failed, retrying...
+2026-03-22 16:14:49.497741 - ⚠️ Price fetch failed, retrying...
+2026-03-22 16:14:52.533782 - ⚠️ Price fetch failed, retrying...
+2026-03-22 16:14:55.548104 - ⚠️ Price fetch failed, retrying...
+2026-03-22 16:14:58.565174 - ⚠️ Price fetch failed, retrying...
+2026-03-22 16:15:01.571855 - ⚠️ Price fetch failed, retrying...
+2026-03-22 16:15:04.594495 - ⚠️ Price fetch failed, retrying...
+2026-03-22 16:15:07.615662 - ⚠️ Price fetch failed, retrying...
+2026-03-22 16:15:10.626937 - ⚠️ Price fetch failed, retrying...
+2026-03-22 16:15:13.633216 - ⚠️ Price fetch failed, retrying...
+2026-03-22 16:15:16.649963 - ⚠️ Price fetch failed, retrying...
+2026-03-22 16:15:19.688088 - ⚠️ Price fetch failed, retrying...
+2026-03-22 16:15:22.714011 - ⚠️ Price fetch failed, retrying...
