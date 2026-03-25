@@ -12,6 +12,10 @@ dist
 dist-ssr
 *.local
 
+# Ignore your folders
+/backend/
+/ibkr-algo/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

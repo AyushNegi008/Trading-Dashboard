@@ -1,7 +1,0 @@
-streamlit
-ib_insync
-pandas
-
-
-
-
